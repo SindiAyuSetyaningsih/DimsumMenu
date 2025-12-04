@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu Dimsum Green Bite</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --green-light: #7BBF4A;
+      --green-dark: #4E8F31;
+      --brown-dark: #2F6A1F;
+      --brown-mid: #7A3F1A;
+      --cream-light: #FFF7E9;
+      --cream-mid: #F0DFC5;
+      --orange-light: #FF9C28;
+      --orange-dark: #F27C22;
+
+      /* apply palette to UI */
+      --bg-dark: var(--green-light);
+      --card-bg: var(--cream-light);
+      --accent: var(--orange-dark);
+      --accent-dark: var(--orange-light);
+      --muted: var(--brown-mid);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: var(--green-light);
+      color:#111;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:40px 20px;
+    }
+
+    .container{max-width:1100px;margin:0 auto}
+
+    header{
+      display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;color:#fff;
+    }
+    header h1{
+      margin:0;font-size:36px;letter-spacing:1px;font-weight:800;text-transform:uppercase;text-shadow:0 2px 0 rgba(0,0,0,0.4)
+    }
+    header .brand{
+      text-align:right;font-size:14px;opacity:0.95
+    }
+    header .title-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+header h2 {
+  margin: 4px 0 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(3,1fr);
+      gap:26px;
+      align-items:start;
+    }
+
+    /* card */
+    .card{
+      background:var(--card-bg);
+      padding:18px 18px 28px;
+      border-radius:22px;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+      text-align:center;
+      position:relative;
+      min-height:230px;
+      overflow:visible;
+    }
+
+    .card .img-wrap{
+      width:120px;height:120px;border-radius:999px;margin:-70px auto 12px;border:8px solid var(--brown-dark);overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center;
+      box-shadow:0 12px 22px rgba(0,0,0,0.25)
+    }
+    .card img{width:100%;height:100%;object-fit:cover;display:block}
+
+    .card h3{margin:6px 0 6px;font-size:18px;font-weight:700}
+    .card p.desc{margin:0 0 14px;color:var(--muted);font-size:13px}
+
+    .price{
+      display:inline-block;background:var(--accent);color:#fff;padding:8px 18px;border-radius:16px;font-weight:700;font-size:15px;box-shadow:0 4px 8px rgba(0,0,0,0.18)
+    }
+
+    /* single wide card at bottom (span full width of one column) */
+    .card-bottom{grid-column:1/2;}
+
+    /* location at bottom right like poster */
+    .location{
+      position:relative;margin-top:36px;color:#fff;display:flex;align-items:center;gap:12px;justify-content:flex-end
+    }
+    .location .pin{width:14px;height:14px;background:#fff;border-radius:4px}
+    .contact{font-weight:700}
+
+    /* responsive */
+    @media (max-width:980px){
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .card-bottom{grid-column:1/3}
+    }
+    @media (max-width:640px){
+      header h1{font-size:22px}
+      header .brand{font-size:12px}
+      body{padding:20px 14px}
+      .grid{grid-template-columns:1fr;gap:20px}
+      .card{padding:16px 16px 24px;border-radius:18px}
+      .card .img-wrap{width:100px;height:100px;margin:-60px auto 10px}
+      .card h3{font-size:16px}
+      .card p.desc{font-size:12px}
+      .price{font-size:14px;padding:6px 14px}
+    }
+      .grid{grid-template-columns:1fr}
+      .card-bottom{grid-column:auto}
+    
+
+    /* small tweaks to mimic poster spacing */
+    .spacer{height:12px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+  <div class="title-group">
+    <h1>𝗠𝗘𝗡𝗨 𝗗𝗜𝗠𝗦𝗨𝗠</h1>
+    <h2>𝐆𝐫𝐞𝐞𝐧 𝐁𝐢𝐭𝐞</h2>
+  </div>
+
+  <div class="brand">
+    <div style="font-weight:700">Dimsum Bandung</div>
+    <div>Dapur Cemil</div>
+  </div>
+</header>
+
+
+    <main>
+      <section class="grid">
+        <!-- Card 1 -->
+        <article class="card">
+          <div class="img-wrap"><img src="https://cdn-image.hipwee.com/wp-content/uploads/2022/02/hipwee-dimsum-ayam-sayur.jpg" alt="Siomay Ayam"></div>
+          <h3>Dimsum Ayam</h3>
+          <p class="desc">Olahan Daging Ayam asli isi 4</p>
+          <div class="price order-btn" data-varian="Dimsum Ayam" data-price="14000">Rp. 14.000</div>
+
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <div class="img-wrap"><img src="https://img-global.cpcdn.com/recipes/6bd32c63b55a746b/1200x630cq90/photo.jpg" alt="Siomay Udang"></div>
+          <h3>Dimsum Sayur Lilit</h3>
+          <p class="desc">Olahan Daging Ayam dan lilitan sayur isi 4</p>
+          <div class="price order-btn" data-varian="Dimsum Sayur Lilit" data-price="14000">Rp. 14.000</div>
+
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <div class="img-wrap"><img src="https://png.pngtree.com/png-vector/20241122/ourmid/pngtree-coming-soon-typography-png-image_14538094.png" alt="Siomay Crab"></div>
+          <h3>Dimsum Crab</h3>
+          <p class="desc">Olahan Daging Ayam dan Kepiting isi 5</p>
+          <div class="price">Rp. 20.000</div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card">
+          <div class="img-wrap"><img src="https://png.pngtree.com/png-vector/20241122/ourmid/pngtree-coming-soon-typography-png-image_14538094.png" alt="Siomay Keju"></div>
+          <h3>Dimsum Keju</h3>
+          <p class="desc">Olahan Daging Ayam dan Keju isi 5</p>
+          <div class="price">Rp. 20.000</div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="card">
+          <div class="img-wrap"><img src="https://png.pngtree.com/png-vector/20241122/ourmid/pngtree-coming-soon-typography-png-image_14538094.png" alt="Bola Rambutan"></div>
+          <h3>Bola Rambutan</h3>
+          <p class="desc">Olahan Daging Ayam isi 3</p>
+          <div class="price">Rp. 15.000</div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="card">
+          <div class="img-wrap"><img src="https://png.pngtree.com/png-vector/20241122/ourmid/pngtree-coming-soon-typography-png-image_14538094.png" alt="Udang Tempura"></div>
+          <h3>Udang Tempura</h3>
+          <p class="desc">Olahan Daging Ayam, Udang, Tepung Roti isi 4</p>
+          <div class="price">Rp. 20.000</div>
+        </article>
+
+        <!-- Bottom single card -->
+        <article class="card card-bottom">
+          <div class="img-wrap"><img src="https://png.pngtree.com/png-vector/20241122/ourmid/pngtree-coming-soon-typography-png-image_14538094.png" alt="Udang Keju"></div>
+          <h3>Udang Keju</h3>
+          <p class="desc">Olahan Daging Ayam, Udang, Keju isi 4</p>
+          <div class="price">Rp. 20.000</div>
+        </article>
+<script>
+  const phoneNumber = "6287897161029"; // ganti dengan nomor kamu
+
+  document.querySelectorAll(".order-btn").forEach(button => {
+    button.addEventListener("click", () => {
+      const varian = button.getAttribute("data-varian");
+      const harga = button.getAttribute("data-price");
+
+      const message = `Halo, saya ingin memesan dimsum:\n` +
+                      `Nama: \n` +
+                      `Jumlah: \n` +
+                      `Varian: ${varian}\n` +
+                      `Harga: Rp. ${harga}`;
+
+      const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+
+      window.open(url, "_blank");
+    });
+  });
+</script>
+
+      </section>
+
+      <div class="spacer"></div>
+
+      <div class="location">
+        <div style="flex:1"></div>
+        <div style="text-align:right">
+          <div style="display:flex;align-items:center;gap:10px;justify-content:flex-end">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div style="text-align:left">
+              <div style="font-weight:800">Gd.Sanusi Universitas Pendidikan Indonesia, Jalan Doktor Setiabudhi No. 229, Gegerkalong, Sukasari, Isola, Kec. Sukasari, Kota Bandung</div>
+              <div style="font-size:13px">Kota Bandung, Jawa Barat Barat 40154</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</body>
+</html>
